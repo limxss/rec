@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style copy.css">
+    <title>Lívia Lima</title>
+</head>
+<body>
+    <header>
+        <p>Lívia Lima</p>
+     <nav>
+            <ul>
+                <li><a href="page.html">home</a></li>
+                <li><a href="aboutgal.html">Gabriela Policarpo</a></li>
+                <li><a href="aboutgus.html">Gustavo Rezende</a></li>
+                <li><a href="aboutisa.html">Isabella Prado</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    
+        <main>
+            <div class="tabs-container">
+    <div class="tab-buttons">
+        <button class="tab-button active" onclick="openTab(event, 'content1')">Pintura</button>
+        <button class="tab-button" onclick="openTab(event, 'content2')">Instrumento</button>
+        <button class="tab-button" onclick="openTab(event, 'content3')">Música</button>
+    </div>
+
+    <div id="content1" class="tab-content">
+        <h3>Conteúdo da Aba 1</h3>
+        <p>Este é o texto que aparece ao clicar na Aba 1.</p>
+    </div>
+
+    <div id="content2" class="tab-content" style="display:none;">
+        <h3>Conteúdo da Aba 2</h3>
+        <p>Este é o texto que aparece ao clicar na Aba 2.</p>
+    </div>
+
+    <div id="content3" class="tab-content" style="display:none;">
+        <h3>Conteúdo da Aba 3</h3>
+        <p>Este é o texto que aparece ao clicar na Aba 3.</p>
+    </div>
+</div>
+        </main>
+        <script src="animation.js"></script>
+<header>
+</body>
+</html>
