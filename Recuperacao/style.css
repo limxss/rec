@@ -44,6 +44,17 @@ body {
     background-color: transparent
  }
 
+ p3 {
+   padding-top: 20px;
+ }
+
+ p4 {
+   margin-left: 40px;
+ }
+
+ p5 {
+   margin-left: 40px;
+ }
 
  img {
     width: 40px;
@@ -53,30 +64,34 @@ body {
  }
 
  div1{
-    margin: 20px;
-   border: 6cm black;
+   padding-top: 20px;
+   display: block;
+   margin: 25px;
     border-radius: 10px;
     text-align: center;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    width: 100%;
-    display: flex;
     background-color: rgb(255, 255, 255);
     align-items: center;
  }
   
+ .Us{
+ width: 400px;
+ height: 260px;
+ margin: 20px;
+ }
+.Us2{
+ width: 400px;
+ height: 260px;
+ margin: 20px;
+ }
 
  footer {
-    display: flex;
-    justify-content: space-between;
+   text-align: center;
     position: fixed;
     bottom: 0;
-    align-items: center;
     width: 100%;
     height: 100%px;
     background-color: white;
  }
 
- .p1{
 
-    text-align: center;
- }
